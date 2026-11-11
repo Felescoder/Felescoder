@@ -4,12 +4,8 @@ Saya adalah seorang pelajar dan pengembang perangkat lunak (software developer) 
 
 ## 🛠️ Teknologi & Skill
 * **Bahasa Pemrograman:** Java
-* **Database Management:** MySQL / MariaDB (XAMPP)
-* **Web Development:** HTML, CSS
+* **Database Management:** MySQL / MariaDB (XAMPP), PostgreSQL
+* **Web Development:** HTML, CSS, Javascript, Vue.js (Nuxt)
 * **Tools:** NetBeans IDE, Git & GitHub
 
 ## 📂 Proyek yang Sedang Dikembangkan
-* **CRUD_Sederhana:** Aplikasi manajemen database berbasis Java desktop dengan arsitektur proyek Maven.
-
----
-*“Simplicity is the soul of efficiency.”*

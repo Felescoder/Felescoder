@@ -14,10 +14,6 @@
 <p align="left">
   <a href="https://www.instagram.com/feleston.neraya_?knvt=NmRuOHd1cHpvem5w" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" /></a>
   &nbsp;&nbsp;
-  <a href="https://instagram.com/USERNAME" target="_blank">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="32" height="32" />
-  </a>
-  &nbsp;&nbsp;
   <a href="https://www.facebook.com/share/19DUvyRnRm/" target="_blank">
     <img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook" width="32" height="32" />
   </a>

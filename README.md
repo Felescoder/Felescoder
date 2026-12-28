@@ -12,16 +12,16 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-  <a href="https://www.instagram.com/feleston.neraya_?knvt=NmRuOHd1cHpvem5w" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" /></a>
+  <a href="https://www.instagram.com/feleston.neraya_" target="_blank">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="32" height="32" />
+  </a>
   &nbsp;&nbsp;
   <a href="https://www.facebook.com/share/19DUvyRnRm/" target="_blank">
     <img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook" width="32" height="32" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.tiktok.com/@felestonhafiz?_r=1&_t=ZS-9CbAHAe5f0A" target="_blank">
+  <a href="https://www.tiktok.com/@felestonhafiz" target="_blank">
     <img src="https://cdn.simpleicons.org/tiktok/FFFFFF" alt="TikTok" width="32" height="32" />
-  </a>
-  </a>
   </a>
 </p>
 
